@@ -23,7 +23,7 @@ results in
 
 Whilst this:
 
-```
+```python
 df.to_csv(r'c:\data\t.csv', index=False)
 ```
 
@@ -39,5 +39,7 @@ a,b
 ```
 
 It's for the situation where you may have some index values you want to save
+
+> https://stackoverflow.com/questions/30605909/pandas-to-csv-call-is-prepending-a-comma
 
 # 
