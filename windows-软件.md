@@ -1,5 +1,3 @@
-[toc]
-
 # sublime
 
 ## 注册码
