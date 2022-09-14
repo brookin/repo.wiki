@@ -1,3 +1,5 @@
+[toc]
+
 # sublime
 
 ## 注册码
@@ -19,3 +21,9 @@ B1D4C178 2F9DDB16 ABAA74E5 95304BEF
 27B7E747 736A1198 B3865734 0B434AA5
 —— END LICENSE ——
 ```
+
+# wox
+
+类似 mac alfred 软件功能
+
+下载地址：https://github.com/Wox-launcher/Wox
