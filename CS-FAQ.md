@@ -53,7 +53,7 @@ for i in text:
 
 python2
 
-```
+```bash
 Python 2.7.16 (default, Aug 30 2021, 14:43:11)
 [GCC Apple LLVM 12.0.5 (clang-1205.0.19.59.6) [+internal-os, ptrauth-isa=deploy on darwin
 Type "help", "copyright", "credits" or "license" for more information.
