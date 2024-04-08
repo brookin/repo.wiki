@@ -50,3 +50,19 @@ text = unicode(text, 'utf-8')
 for i in text:
     print(i)
 ```
+
+python2
+
+```
+Python 2.7.16 (default, Aug 30 2021, 14:43:11)
+[GCC Apple LLVM 12.0.5 (clang-1205.0.19.59.6) [+internal-os, ptrauth-isa=deploy on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> str = "我爱北京天安门"
+>>> str
+'\xe6\x88\x91\xe7\x88\xb1\xe5\x8c\x97\xe4\xba\xac\xe5\xa4\xa9\xe5\xae\x89\xe9\x97\xa8'
+>>> str = unicode(str, 'utf-8')
+>>> str
+u'\u6211\u7231\u5317\u4eac\u5929\u5b89\u95e8'
+>>> print(str)
+我爱北京天安门
+```
