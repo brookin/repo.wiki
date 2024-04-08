@@ -30,18 +30,23 @@ cat space_line.txt | tr -s "\n"
 
 python3默认是unicode，所以python3可以直接循环，但是python2不可以
 
-```
+```python3
 text='中文测试'
-text = unicode(text, 'utf-8')
 for i in text:
-    print i
+    print(i)
 ```
 
 同样的代码，在python3下运行就没有任何问题。python3强制unicode编码，就可以拆分成一个个汉字
 
-```
+```python2
 # encoding=utf-8
-a = u'中文测试'
-for i in a:
-    print i
+
+text='中文测试'
+text = unicode(text, 'utf-8')
+
+# same as below
+# text=u'中文测试'
+
+for i in text:
+    print(i)
 ```
