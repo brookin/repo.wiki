@@ -66,3 +66,36 @@ u'\u6211\u7231\u5317\u4eac\u5929\u5b89\u95e8'
 >>> print(str)
 我爱北京天安门
 ```
+
+## 5. json 格式化
+
+```json
+{
+    "name": "china",
+    "area": "asia",
+    "city": 36
+}
+```
+
+用法 1
+
+```bash
+$ echo '{"name": "china", "area": "asia", "city": 36}' | python -m json.tool
+{
+    "name": "china",
+    "area": "asia",
+    "city": 36
+}
+```
+
+用法 2
+
+```
+$ echo '{"name": "china", "area": "asia", "city": 36}' > /tmp/test.json
+$ python -m json.tool < /tmp/test.json
+{
+    "name": "china",
+    "area": "asia",
+    "city": 36
+}
+```
