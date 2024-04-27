@@ -103,7 +103,17 @@ $ echo '{"name": "china", "area": "asia", "city": 36}' | python -m json.tool | p
 
 ```
 $ echo '{"name": "china", "area": "asia", "city": 36}' > /tmp/test.json
+
+# 作为标准输入
 $ python -m json.tool < /tmp/test.json
+{
+    "name": "china",
+    "area": "asia",
+    "city": 36
+}
+
+# 直接作为参数
+$ python -m json.tool /tmp/test.json
 {
     "name": "china",
     "area": "asia",
