@@ -86,7 +86,18 @@ $ echo '{"name": "china", "area": "asia", "city": 36}' | python -m json.tool
     "area": "asia",
     "city": 36
 }
+
+
+$ echo '{"name": "china", "area": "asia", "city": 36}' | python -m json.tool | pygmentize -l json
+{
+    "name": "china",
+    "area": "asia",
+    "city": 36
+}
 ```
+
+<img width="824" alt="image" src="https://github.com/brookin/repo/assets/29767879/2c7b1c93-ca98-4e18-b341-7e9e554be682">
+
 
 用法 2
 
