@@ -67,7 +67,7 @@ u'\u6211\u7231\u5317\u4eac\u5929\u5b89\u95e8'
 我爱北京天安门
 ```
 
-## 5. json 格式化
+### 5. json 格式化
 
 ```json
 {
@@ -120,3 +120,8 @@ $ python -m json.tool /tmp/test.json
     "city": 36
 }
 ```
+
+### 6. mac 软件安装路径
+
+Mac 系统自带的 python 环境默认启动路径在：/usr/bin
+用户安装的 python 环境默认启动路径在：/usr/local/bin
