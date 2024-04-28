@@ -10,13 +10,11 @@
 
 ### 2. 删除空行
 
-tr
-```
-cat space_line.txt | tr -s "\n"
-```
+    cat space_line.txt | tr -s "\n"
 
 
 ### 3. mac 软件安装路径
 
-Mac 系统自带的 python 环境默认启动路径在：/usr/bin
-用户安装的 python 环境默认启动路径在：/usr/local/bin
+自带的 python 环境默认启动路径：`/usr/bin`
+
+用户安装的 python 环境默认启动路径：`/usr/local/bin`
