@@ -63,3 +63,14 @@ if isinstance(e, Iterable):
 
 ```
 However, this does not check for classes that are iterable through `__getitem__`.
+
+
+> Since Python 3.5 you can use the typing module from the standard library for type related things:
+
+```python
+from typing import Iterable
+
+
+if isinstance(my_item, Iterable):
+    print(True)
+```
