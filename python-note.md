@@ -27,7 +27,9 @@ but in my experience it's better to quote more, rather than less.
 
 ## check object iterable
 
-Oct 14, 2024
+> Date: Oct 14, 2024
+> 
+> Refer: https://stackoverflow.com/questions/1952464/python-how-to-determine-if-an-object-is-iterable
 
 Checking for `__iter__` works on sequence types, but it would fail on e.g. strings in Python 2. I would like to know the right answer too, until then, here is one possibility (which would work on strings, too):
 
